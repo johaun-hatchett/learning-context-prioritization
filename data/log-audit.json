@@ -1,0 +1,58 @@
+{
+  "scope": "Local low-effort solo/pair logs; only aggregate audit is released. No collection-wide rejection rate is inferred.",
+  "models": {
+    "gemini-3.5-flash-lite": {
+      "all_logged_attempts": 27564,
+      "analyzed_condition_logged_attempts": 25911,
+      "valid_first_five": 25800,
+      "parsed_longer_than_five": 73,
+      "recoverable_strategy_orders": 25911,
+      "outside_analyzed_trial_prefix": 450,
+      "invalid_first_five": 111,
+      "other_condition_attempts": 1203,
+      "main_released_records": 26100,
+      "accepted_records_matching_logged_response": 25800,
+      "accepted_trial_ids_with_any_logged_attempt": 25800,
+      "distinct_logged_strategy_orders": 25800,
+      "log_sha256": {
+        "runs/gemini-3.5-flash-lite/reasoning-low/solo-policies/llm_interactions.log": "8f5a32f2eea8258ac737080c5a795ecc8745234892d93ec0b9606ff127919f71",
+        "runs/gemini-3.5-flash-lite/reasoning-low/pair-policies/llm_interactions.log": "467aab853d0512498a500a21c003459388343db95061ae192833be8f1818b0fa"
+      },
+      "coverage_definition": "A match requires analyzed prompt profile identities, trial ID, and the same ordered first-five parsed strategies as the released record. Duplicate log attempts are not separate covered records."
+    },
+    "gpt-6-luna": {
+      "all_logged_attempts": 25673,
+      "analyzed_condition_logged_attempts": 25673,
+      "valid_first_five": 25650,
+      "parsed_longer_than_five": 0,
+      "recoverable_strategy_orders": 25673,
+      "invalid_first_five": 23,
+      "main_released_records": 26100,
+      "accepted_records_matching_logged_response": 25650,
+      "accepted_trial_ids_with_any_logged_attempt": 25650,
+      "distinct_logged_strategy_orders": 25650,
+      "log_sha256": {
+        "runs/gpt-6-luna/reasoning-low/solo-policies/llm_interactions.log": "7119ad05dba8f3e7260f60ca69a3a322befa332a12aaf5dca42026b80810e494",
+        "runs/gpt-6-luna/reasoning-low/pair-policies/llm_interactions.log": "208a765c0d8d7b36ece1a0770a55efb3cd18f2526c30cc0067c3a20efd7977e6"
+      },
+      "coverage_definition": "A match requires analyzed prompt profile identities, trial ID, and the same ordered first-five parsed strategies as the released record. Duplicate log attempts are not separate covered records."
+    },
+    "claude-haiku-5-5": {
+      "all_logged_attempts": 26067,
+      "analyzed_condition_logged_attempts": 26067,
+      "valid_first_five": 25650,
+      "parsed_longer_than_five": 9,
+      "recoverable_strategy_orders": 26067,
+      "invalid_first_five": 417,
+      "main_released_records": 26100,
+      "accepted_records_matching_logged_response": 25650,
+      "accepted_trial_ids_with_any_logged_attempt": 25650,
+      "distinct_logged_strategy_orders": 25650,
+      "log_sha256": {
+        "runs/claude-haiku-5-5/reasoning-low/solo-policies/llm_interactions.log": "6773344b10072b4142d922248f36629b126004089f7cd446b5cb199454a64213",
+        "runs/claude-haiku-5-5/reasoning-low/pair-policies/llm_interactions.log": "4cfcc74bc4b07eb90921ce4117be256f5b444202eb150ffd812241fddba55b77"
+      },
+      "coverage_definition": "A match requires analyzed prompt profile identities, trial ID, and the same ordered first-five parsed strategies as the released record. Duplicate log attempts are not separate covered records."
+    }
+  }
+}

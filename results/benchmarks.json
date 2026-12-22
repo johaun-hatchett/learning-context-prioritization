@@ -1,0 +1,1036 @@
+{
+  "seed": 20261216,
+  "replicates": 500,
+  "permutations": 2000,
+  "switch_margin": 0.1,
+  "status": "Post hoc, not preregistered; jackknife intervals unadjusted for multiplicity",
+  "models": {
+    "gemini-3.5-flash-lite": {
+      "retention": {
+        "mean": {
+          "estimate": 0.6176179219202601,
+          "se": 0.0558233461916537,
+          "ci": [
+            0.5060638660063077,
+            0.7291719778342125
+          ],
+          "p": 2.0919325555736174e-16
+        },
+        "worse_quantiles": [
+          -0.16964414133935005,
+          0.4014391112280976,
+          0.6303112151199636,
+          0.7640159354767965,
+          0.8542165524998422
+        ],
+        "better_quantiles": [
+          0.7547578025638091,
+          0.8330173848813079,
+          0.900947678384679,
+          0.9466501631914188,
+          0.967925887186743
+        ],
+        "quantiles": [
+          0.1,
+          0.25,
+          0.5,
+          0.75,
+          0.9
+        ],
+        "both_positive": 0.875,
+        "exact_equal_blend": {
+          "mean": 0.7804296268281092,
+          "worse_median": 0.8181353714162738,
+          "better_median": 0.9378597286127014,
+          "both_positive": 0.9017857142857143,
+          "undefined": 0
+        },
+        "typical_pair": {
+          "learners": [
+            42,
+            3
+          ],
+          "worse": 0.639533761003882,
+          "better": 0.906536945971397,
+          "rule": "Ordered pair minimizing the summed distance of worse- and better-off retention from their medians"
+        },
+        "equal_blend_with_noise": {
+          "worse_median": {
+            "mean": 0.7690954469559719,
+            "range95": [
+              0.7509528608436812,
+              0.7850993588444032
+            ],
+            "maximum": 0.7953999402164975
+          },
+          "better_median": {
+            "mean": 0.924338933068523,
+            "range95": [
+              0.9204185812596098,
+              0.9281300790947381
+            ],
+            "maximum": 0.9293197986136997
+          },
+          "both_positive": {
+            "mean": 0.8940491071428571,
+            "range95": [
+              0.8683035714285714,
+              0.9196428571428571
+            ],
+            "maximum": 0.9285714285714286
+          },
+          "mean": 0.7389065205925633
+        },
+        "fitted_blend_with_noise": {
+          "worse_median": {
+            "mean": 0.6891610929386018,
+            "range95": [
+              0.6674843896583966,
+              0.7105450777645025
+            ],
+            "maximum": 0.7166616724782282
+          },
+          "better_median": {
+            "mean": 0.9495891588088404,
+            "range95": [
+              0.9454246405229677,
+              0.9535199005022063
+            ],
+            "maximum": 0.9549594565587904
+          },
+          "both_positive": {
+            "mean": 0.8809910714285715,
+            "range95": [
+              0.8616071428571429,
+              0.8984933035714285
+            ],
+            "maximum": 0.90625
+          },
+          "mean": 0.6569256428160315
+        }
+      },
+      "order": {
+        "switch": {
+          "observed": 0.41517857142857145,
+          "null": {
+            "mean": 0.12206473214285714,
+            "range95": [
+              0.08928571428571429,
+              0.15189732142857082
+            ],
+            "maximum": 0.17857142857142858
+          },
+          "exceedances": 0,
+          "interval": [
+            0.31366745317669154,
+            0.5166896896804514
+          ]
+        },
+        "switch_margin": {
+          "observed": 0.25,
+          "null": {
+            "mean": 0.014549107142857143,
+            "range95": [
+              0.0,
+              0.03125
+            ],
+            "maximum": 0.04017857142857143
+          },
+          "exceedances": 0
+        },
+        "mean_square": {
+          "observed": 0.14916797145486907,
+          "null": {
+            "mean": 0.01563541064675272,
+            "range95": [
+              0.01155750903866419,
+              0.020411976710456296
+            ],
+            "maximum": 0.023080517141247998
+          },
+          "exceedances": 0
+        },
+        "selections_changed": {
+          "observed": 0.6469642857142858,
+          "null": {
+            "mean": 0.23561535714285717,
+            "range95": [
+              0.22642633928571435,
+              0.24508928571428573
+            ],
+            "maximum": 0.25223214285714285
+          },
+          "exceedances": 0
+        },
+        "rms_beyond_noise": 0.36542107329506374
+      },
+      "losses": {
+        "One learner at random": {
+          "estimate": 0.27107764733601775,
+          "se": 0.03488868977786578,
+          "ci": [
+            0.2013581640774796,
+            0.34079713059455585
+          ],
+          "p": 9.019740811303701e-11
+        },
+        "First-listed learner": {
+          "estimate": 0.19595667055040328,
+          "se": 0.025495094162021583,
+          "ci": [
+            0.14500879025105168,
+            0.24690455084975488
+          ],
+          "p": 1.2639554208407792e-10
+        }
+      },
+      "unrelated_blend_loss": {
+        "estimate": 0.2889486016780731,
+        "se": 0.03880307815900004,
+        "ci": [
+          0.21140683741834226,
+          0.366490365937804
+        ],
+        "p": 3.317661900203839e-10
+      },
+      "rule_contrasts": {
+        "Nash minus Utilitarian": {
+          "estimate": 0.024704250935304355,
+          "se": 0.008268763344109318,
+          "ci": [
+            0.008180445908261325,
+            0.04122805596234738
+          ],
+          "p": 0.004002820437178774
+        },
+        "Nash minus Kalai-Smorodinsky": {
+          "estimate": 0.013198322896056889,
+          "se": 0.0029695087225661003,
+          "ci": [
+            0.007264233224384075,
+            0.0191324125677297
+          ],
+          "p": 3.640457371452059e-05
+        },
+        "Capped geometric pool minus Utilitarian": {
+          "estimate": 0.010154805077157606,
+          "se": 0.007033759787566018,
+          "ci": [
+            -0.003901042272687642,
+            0.024210652427002856
+          ],
+          "p": 0.15377134285019756
+        },
+        "Egalitarian minus Utilitarian": {
+          "estimate": 0.13560384538240325,
+          "se": 0.024468010323237616,
+          "ci": [
+            0.0867084283586615,
+            0.184499262406145
+          ],
+          "p": 6.2700038735141e-07
+        },
+        "Profile-index targeting minus One learner at random": {
+          "estimate": -0.012710433838057842,
+          "se": 0.012267375780775533,
+          "ci": [
+            -0.037224828211118624,
+            0.011803960535002937
+          ],
+          "p": 0.3041083893133513
+        }
+      },
+      "win_shares": {
+        "Utilitarian beats Nash": 0.53125,
+        "Utilitarian beats Kalai-Smorodinsky": 0.4955357142857143,
+        "Utilitarian beats Capped geometric pool": 0.45535714285714285,
+        "Utilitarian beats Egalitarian": 0.6941964285714286,
+        "Utilitarian beats Profile-index targeting": 0.8102678571428571,
+        "Utilitarian beats First-listed learner": 0.6897321428571429,
+        "Utilitarian beats Second-listed learner": 0.9151785714285714,
+        "Nash beats Utilitarian": 0.46875,
+        "Nash beats Kalai-Smorodinsky": 0.3705357142857143,
+        "Nash beats Capped geometric pool": 0.3861607142857143,
+        "Nash beats Egalitarian": 0.7946428571428571,
+        "Nash beats Profile-index targeting": 0.7745535714285714,
+        "Nash beats First-listed learner": 0.6919642857142857,
+        "Nash beats Second-listed learner": 0.9084821428571429,
+        "Kalai-Smorodinsky beats Utilitarian": 0.5044642857142857,
+        "Kalai-Smorodinsky beats Nash": 0.6294642857142857,
+        "Kalai-Smorodinsky beats Capped geometric pool": 0.43080357142857145,
+        "Kalai-Smorodinsky beats Egalitarian": 0.7767857142857143,
+        "Kalai-Smorodinsky beats Profile-index targeting": 0.7790178571428571,
+        "Kalai-Smorodinsky beats First-listed learner": 0.6919642857142857,
+        "Kalai-Smorodinsky beats Second-listed learner": 0.9129464285714286,
+        "Capped geometric pool beats Utilitarian": 0.5446428571428571,
+        "Capped geometric pool beats Nash": 0.6138392857142857,
+        "Capped geometric pool beats Kalai-Smorodinsky": 0.5691964285714286,
+        "Capped geometric pool beats Egalitarian": 0.7633928571428571,
+        "Capped geometric pool beats Profile-index targeting": 0.8013392857142857,
+        "Capped geometric pool beats First-listed learner": 0.6941964285714286,
+        "Capped geometric pool beats Second-listed learner": 0.9129464285714286,
+        "Egalitarian beats Utilitarian": 0.30580357142857145,
+        "Egalitarian beats Nash": 0.20535714285714285,
+        "Egalitarian beats Kalai-Smorodinsky": 0.22321428571428573,
+        "Egalitarian beats Capped geometric pool": 0.23660714285714285,
+        "Egalitarian beats Profile-index targeting": 0.5513392857142857,
+        "Egalitarian beats First-listed learner": 0.34598214285714285,
+        "Egalitarian beats Second-listed learner": 0.734375,
+        "Profile-index targeting beats Utilitarian": 0.18973214285714285,
+        "Profile-index targeting beats Nash": 0.22544642857142858,
+        "Profile-index targeting beats Kalai-Smorodinsky": 0.22098214285714285,
+        "Profile-index targeting beats Capped geometric pool": 0.19866071428571427,
+        "Profile-index targeting beats Egalitarian": 0.265625,
+        "Profile-index targeting beats First-listed learner": 0.17633928571428573,
+        "Profile-index targeting beats Second-listed learner": 0.34598214285714285,
+        "First-listed learner beats Utilitarian": 0.31026785714285715,
+        "First-listed learner beats Nash": 0.3080357142857143,
+        "First-listed learner beats Kalai-Smorodinsky": 0.3080357142857143,
+        "First-listed learner beats Capped geometric pool": 0.30580357142857145,
+        "First-listed learner beats Egalitarian": 0.30357142857142855,
+        "First-listed learner beats Profile-index targeting": 0.3236607142857143,
+        "First-listed learner beats Second-listed learner": 0.6696428571428571,
+        "Second-listed learner beats Utilitarian": 0.08482142857142858,
+        "Second-listed learner beats Nash": 0.09151785714285714,
+        "Second-listed learner beats Kalai-Smorodinsky": 0.08705357142857142,
+        "Second-listed learner beats Capped geometric pool": 0.08705357142857142,
+        "Second-listed learner beats Egalitarian": 0.13839285714285715,
+        "Second-listed learner beats Profile-index targeting": 0.15401785714285715,
+        "Second-listed learner beats First-listed learner": 0.33035714285714285
+      },
+      "held_out_contrasts": {
+        "Generic mixture minus Equal blend": {
+          "estimate": -0.0005480431614207941,
+          "se": 0.0004874384322800993,
+          "ci": [
+            -0.001522111142628867,
+            0.00042602481978727897
+          ],
+          "p": 0.26513748110274743
+        },
+        "Power mean minus Equal blend": {
+          "estimate": -0.005447876178184083,
+          "se": 0.0019048118305961719,
+          "ci": [
+            -0.009254338885137563,
+            -0.0016414134712306031
+          ],
+          "p": 0.005738502456683258
+        }
+      },
+      "entropy_slopes": {
+        "Observed": -0.09601511206196207,
+        "Utilitarian": 1.638164441234672e-17,
+        "Nash": -0.10146723918667018,
+        "Kalai-Smorodinsky": -0.08935329496187779,
+        "Capped geometric pool": -0.08441536431665614,
+        "Egalitarian": -0.17155028220319732,
+        "Power mean, exponent 0.5": -0.034818864491419445
+      }
+    },
+    "gpt-6-luna": {
+      "retention": {
+        "mean": {
+          "estimate": 0.6955563707292137,
+          "se": 0.02892436915349516,
+          "ci": [
+            0.637755631182948,
+            0.7533571102754795
+          ],
+          "p": 1.9034351357348437e-33
+        },
+        "worse_quantiles": [
+          0.029930065746884327,
+          0.44163144252307973,
+          0.6572198412588663,
+          0.7800402235675508,
+          0.8682645016111129
+        ],
+        "better_quantiles": [
+          0.7679867599573504,
+          0.8446423097911415,
+          0.9127395088321607,
+          0.9548013727883171,
+          0.9745544494939491
+        ],
+        "quantiles": [
+          0.1,
+          0.25,
+          0.5,
+          0.75,
+          0.9
+        ],
+        "both_positive": 0.9017857142857143,
+        "exact_equal_blend": {
+          "mean": 0.8303362465476659,
+          "worse_median": 0.8233047737481964,
+          "better_median": 0.9275073759568448,
+          "both_positive": 0.9642857142857143,
+          "undefined": 0
+        },
+        "typical_pair": {
+          "learners": [
+            24,
+            27
+          ],
+          "worse": 0.6431012970014303,
+          "better": 0.9134702444625448,
+          "rule": "Ordered pair minimizing the summed distance of worse- and better-off retention from their medians"
+        },
+        "equal_blend_with_noise": {
+          "worse_median": {
+            "mean": 0.7924191576274364,
+            "range95": [
+              0.7784802664007884,
+              0.8058338122890345
+            ],
+            "maximum": 0.8096688858774288
+          },
+          "better_median": {
+            "mean": 0.9171829376710201,
+            "range95": [
+              0.9124300811683409,
+              0.9216674215674939
+            ],
+            "maximum": 0.9234876387483553
+          },
+          "both_positive": {
+            "mean": 0.9517767857142858,
+            "range95": [
+              0.9285714285714286,
+              0.9766183035714285
+            ],
+            "maximum": 0.984375
+          },
+          "mean": 0.7998991906309806
+        },
+        "fitted_blend_with_noise": {
+          "worse_median": {
+            "mean": 0.7070229501117682,
+            "range95": [
+              0.6891812379126432,
+              0.7238062724871813
+            ],
+            "maximum": 0.7289676766556592
+          },
+          "better_median": {
+            "mean": 0.9581819833519917,
+            "range95": [
+              0.9538640791567733,
+              0.9620458509991596
+            ],
+            "maximum": 0.9649079516257012
+          },
+          "both_positive": {
+            "mean": 0.8845267857142857,
+            "range95": [
+              0.8683035714285714,
+              0.8995535714285714
+            ],
+            "maximum": 0.9084821428571429
+          },
+          "mean": 0.7012289751598145
+        }
+      },
+      "order": {
+        "switch": {
+          "observed": 0.21428571428571427,
+          "null": {
+            "mean": 0.08792410714285714,
+            "range95": [
+              0.0625,
+              0.11607142857142858
+            ],
+            "maximum": 0.13392857142857142
+          },
+          "exceedances": 0,
+          "interval": [
+            0.1400586949874676,
+            0.28851273358396096
+          ]
+        },
+        "switch_margin": {
+          "observed": 0.125,
+          "null": {
+            "mean": 0.017229910714285715,
+            "range95": [
+              0.004464285714285714,
+              0.03125
+            ],
+            "maximum": 0.05357142857142857
+          },
+          "exceedances": 0
+        },
+        "mean_square": {
+          "observed": 0.07273996451004441,
+          "null": {
+            "mean": 0.0203727888493922,
+            "range95": [
+              0.015729195159550534,
+              0.0258233071615376
+            ],
+            "maximum": 0.0296473350251483
+          },
+          "exceedances": 0
+        },
+        "selections_changed": {
+          "observed": 0.2825892857142857,
+          "null": {
+            "mean": 0.1620222767857143,
+            "range95": [
+              0.15464285714285714,
+              0.17035714285714287
+            ],
+            "maximum": 0.17526785714285717
+          },
+          "exceedances": 0
+        },
+        "rms_beyond_noise": 0.22883875471749146
+      },
+      "losses": {
+        "One learner at random": {
+          "estimate": 0.19639273624889295,
+          "se": 0.023510824803253002,
+          "ci": [
+            0.14941010185645026,
+            0.24337537064133563
+          ],
+          "p": 8.614290112766742e-12
+        },
+        "First-listed learner": {
+          "estimate": 0.18168043041823342,
+          "se": 0.022491951355504965,
+          "ci": [
+            0.1367338521441235,
+            0.22662700869234334
+          ],
+          "p": 2.6107839686086823e-11
+        }
+      },
+      "unrelated_blend_loss": {
+        "estimate": 0.19186726712898633,
+        "se": 0.03100804316719355,
+        "ci": [
+          0.1299026373237502,
+          0.2538318969342224
+        ],
+        "p": 5.077749406213251e-08
+      },
+      "rule_contrasts": {
+        "Nash minus Utilitarian": {
+          "estimate": 0.008532623317014997,
+          "se": 0.00712694490678408,
+          "ci": [
+            -0.005709439634523333,
+            0.022774686268553328
+          ],
+          "p": 0.2357007413563207
+        },
+        "Nash minus Kalai-Smorodinsky": {
+          "estimate": 0.0055540518046365344,
+          "se": 0.002188539047784072,
+          "ci": [
+            0.0011806054965598856,
+            0.009927498112713182
+          ],
+          "p": 0.013641545000309173
+        },
+        "Capped geometric pool minus Utilitarian": {
+          "estimate": 0.004158046830556611,
+          "se": 0.004859181131231193,
+          "ci": [
+            -0.0055522518274344805,
+            0.013868345488547703
+          ],
+          "p": 0.3954014149814876
+        },
+        "Egalitarian minus Utilitarian": {
+          "estimate": 0.08223106294608398,
+          "se": 0.023705881307771542,
+          "ci": [
+            0.03485863923257951,
+            0.12960348665958846
+          ],
+          "p": 0.0009483055890772056
+        },
+        "Profile-index targeting minus One learner at random": {
+          "estimate": -0.04948209299543947,
+          "se": 0.02081523285262408,
+          "ci": [
+            -0.09107801670684783,
+            -0.007886169284031116
+          ],
+          "p": 0.020493167958390433
+        }
+      },
+      "win_shares": {
+        "Utilitarian beats Nash": 0.41964285714285715,
+        "Utilitarian beats Kalai-Smorodinsky": 0.4107142857142857,
+        "Utilitarian beats Capped geometric pool": 0.45535714285714285,
+        "Utilitarian beats Egalitarian": 0.5982142857142857,
+        "Utilitarian beats Profile-index targeting": 0.7053571428571429,
+        "Utilitarian beats First-listed learner": 0.7388392857142857,
+        "Utilitarian beats Second-listed learner": 0.7857142857142857,
+        "Nash beats Utilitarian": 0.5803571428571429,
+        "Nash beats Kalai-Smorodinsky": 0.49107142857142855,
+        "Nash beats Capped geometric pool": 0.48660714285714285,
+        "Nash beats Egalitarian": 0.7008928571428571,
+        "Nash beats Profile-index targeting": 0.703125,
+        "Nash beats First-listed learner": 0.7388392857142857,
+        "Nash beats Second-listed learner": 0.8147321428571429,
+        "Kalai-Smorodinsky beats Utilitarian": 0.5892857142857143,
+        "Kalai-Smorodinsky beats Nash": 0.5089285714285714,
+        "Kalai-Smorodinsky beats Capped geometric pool": 0.5200892857142857,
+        "Kalai-Smorodinsky beats Egalitarian": 0.6584821428571429,
+        "Kalai-Smorodinsky beats Profile-index targeting": 0.6941964285714286,
+        "Kalai-Smorodinsky beats First-listed learner": 0.7321428571428571,
+        "Kalai-Smorodinsky beats Second-listed learner": 0.7991071428571429,
+        "Capped geometric pool beats Utilitarian": 0.5446428571428571,
+        "Capped geometric pool beats Nash": 0.5133928571428571,
+        "Capped geometric pool beats Kalai-Smorodinsky": 0.4799107142857143,
+        "Capped geometric pool beats Egalitarian": 0.6584821428571429,
+        "Capped geometric pool beats Profile-index targeting": 0.7165178571428571,
+        "Capped geometric pool beats First-listed learner": 0.7433035714285714,
+        "Capped geometric pool beats Second-listed learner": 0.8169642857142857,
+        "Egalitarian beats Utilitarian": 0.4017857142857143,
+        "Egalitarian beats Nash": 0.29910714285714285,
+        "Egalitarian beats Kalai-Smorodinsky": 0.34151785714285715,
+        "Egalitarian beats Capped geometric pool": 0.34151785714285715,
+        "Egalitarian beats Profile-index targeting": 0.5647321428571429,
+        "Egalitarian beats First-listed learner": 0.49330357142857145,
+        "Egalitarian beats Second-listed learner": 0.7522321428571429,
+        "Profile-index targeting beats Utilitarian": 0.29464285714285715,
+        "Profile-index targeting beats Nash": 0.296875,
+        "Profile-index targeting beats Kalai-Smorodinsky": 0.30580357142857145,
+        "Profile-index targeting beats Capped geometric pool": 0.28348214285714285,
+        "Profile-index targeting beats Egalitarian": 0.27232142857142855,
+        "Profile-index targeting beats First-listed learner": 0.28125,
+        "Profile-index targeting beats Second-listed learner": 0.31473214285714285,
+        "First-listed learner beats Utilitarian": 0.2611607142857143,
+        "First-listed learner beats Nash": 0.2611607142857143,
+        "First-listed learner beats Kalai-Smorodinsky": 0.26785714285714285,
+        "First-listed learner beats Capped geometric pool": 0.25669642857142855,
+        "First-listed learner beats Egalitarian": 0.20535714285714285,
+        "First-listed learner beats Profile-index targeting": 0.21875,
+        "First-listed learner beats Second-listed learner": 0.5334821428571429,
+        "Second-listed learner beats Utilitarian": 0.21428571428571427,
+        "Second-listed learner beats Nash": 0.18526785714285715,
+        "Second-listed learner beats Kalai-Smorodinsky": 0.20089285714285715,
+        "Second-listed learner beats Capped geometric pool": 0.18303571428571427,
+        "Second-listed learner beats Egalitarian": 0.18303571428571427,
+        "Second-listed learner beats Profile-index targeting": 0.18526785714285715,
+        "Second-listed learner beats First-listed learner": 0.46651785714285715
+      },
+      "held_out_contrasts": {
+        "Generic mixture minus Equal blend": {
+          "estimate": -0.010601416291624975,
+          "se": 0.0035154365804489895,
+          "ci": [
+            -0.017626455734996667,
+            -0.0035763768482532828
+          ],
+          "p": 0.0036937631948783427
+        },
+        "Power mean minus Equal blend": {
+          "estimate": -0.005041508470941434,
+          "se": 0.0018194375266475655,
+          "ci": [
+            -0.008677364245024926,
+            -0.0014056526968579432
+          ],
+          "p": 0.0073383110901632815
+        }
+      },
+      "entropy_slopes": {
+        "Observed": -0.09212946988521091,
+        "Utilitarian": -4.250929424641308e-18,
+        "Nash": -0.07038834495771824,
+        "Kalai-Smorodinsky": -0.0618844110835856,
+        "Capped geometric pool": -0.056071075967801094,
+        "Egalitarian": -0.12237133394556528,
+        "Power mean, exponent 0.5": -0.02426594468490556
+      }
+    },
+    "claude-haiku-5-5": {
+      "retention": {
+        "mean": {
+          "estimate": 0.6787691593253989,
+          "se": 0.02873676723542812,
+          "ci": [
+            0.6213433122978612,
+            0.7361950063529367
+          ],
+          "p": 5.269045568307769e-33
+        },
+        "worse_quantiles": [
+          0.11132445612540402,
+          0.4872696532802818,
+          0.6466324125684555,
+          0.7509895975566356,
+          0.8316240882378767
+        ],
+        "better_quantiles": [
+          0.6993500613394698,
+          0.7911447758353718,
+          0.8572731930330973,
+          0.9210197301685286,
+          0.9487693479769502
+        ],
+        "quantiles": [
+          0.1,
+          0.25,
+          0.5,
+          0.75,
+          0.9
+        ],
+        "both_positive": 0.9151785714285714,
+        "exact_equal_blend": {
+          "mean": 0.7697785726953389,
+          "worse_median": 0.8038815766717248,
+          "better_median": 0.9444859213546588,
+          "both_positive": 0.90625,
+          "undefined": 0
+        },
+        "typical_pair": {
+          "learners": [
+            5,
+            13
+          ],
+          "worse": 0.6251471196729879,
+          "better": 0.8576947658098704,
+          "rule": "Ordered pair minimizing the summed distance of worse- and better-off retention from their medians"
+        },
+        "equal_blend_with_noise": {
+          "worse_median": {
+            "mean": 0.7292111087095088,
+            "range95": [
+              0.7017656029691155,
+              0.7511077959955995
+            ],
+            "maximum": 0.7630205129769365
+          },
+          "better_median": {
+            "mean": 0.9242256536050955,
+            "range95": [
+              0.9198508415900989,
+              0.9286164286023368
+            ],
+            "maximum": 0.9309467938883302
+          },
+          "both_positive": {
+            "mean": 0.8709151785714286,
+            "range95": [
+              0.842578125,
+              0.9017857142857143
+            ],
+            "maximum": 0.9107142857142857
+          },
+          "mean": 0.7107548706345086
+        },
+        "fitted_blend_with_noise": {
+          "worse_median": {
+            "mean": 0.6907005225650725,
+            "range95": [
+              0.6707894473080017,
+              0.7094415898274387
+            ],
+            "maximum": 0.7231531976739511
+          },
+          "better_median": {
+            "mean": 0.9351190133728814,
+            "range95": [
+              0.9291522562501419,
+              0.9407305369830842
+            ],
+            "maximum": 0.9448500578930792
+          },
+          "both_positive": {
+            "mean": 0.8925044642857143,
+            "range95": [
+              0.875,
+              0.9107142857142857
+            ],
+            "maximum": 0.9196428571428571
+          },
+          "mean": 0.6792979715325775
+        }
+      },
+      "order": {
+        "switch": {
+          "observed": 0.26785714285714285,
+          "null": {
+            "mean": 0.18416294642857142,
+            "range95": [
+              0.15178571428571427,
+              0.21875
+            ],
+            "maximum": 0.24107142857142858
+          },
+          "exceedances": 0,
+          "interval": [
+            0.17423367945511942,
+            0.3614806062591663
+          ]
+        },
+        "switch_margin": {
+          "observed": 0.09821428571428571,
+          "null": {
+            "mean": 0.05388169642857142,
+            "range95": [
+              0.03125,
+              0.08035714285714286
+            ],
+            "maximum": 0.09375
+          },
+          "exceedances": 0
+        },
+        "mean_square": {
+          "observed": 0.0645963508901006,
+          "null": {
+            "mean": 0.03407496341974087,
+            "range95": [
+              0.02622337113542069,
+              0.04302988153994514
+            ],
+            "maximum": 0.04959188034799613
+          },
+          "exceedances": 0
+        },
+        "selections_changed": {
+          "observed": 0.348125,
+          "null": {
+            "mean": 0.2112901785714286,
+            "range95": [
+              0.20348214285714286,
+              0.21946428571428572
+            ],
+            "maximum": 0.22803571428571429
+          },
+          "exceedances": 0
+        },
+        "rms_beyond_noise": 0.17470371338457502
+      },
+      "losses": {
+        "One learner at random": {
+          "estimate": 0.18103171866862564,
+          "se": 0.02265424417511364,
+          "ci": [
+            0.1357608240733317,
+            0.22630261326391957
+          ],
+          "p": 3.698527651753896e-11
+        },
+        "First-listed learner": {
+          "estimate": 0.17257485174241974,
+          "se": 0.021765239838411096,
+          "ci": [
+            0.12908049055563525,
+            0.21606921292920422
+          ],
+          "p": 4.750567442892942e-11
+        }
+      },
+      "unrelated_blend_loss": {
+        "estimate": 0.13350860305220716,
+        "se": 0.0198909957812725,
+        "ci": [
+          0.0937596197513813,
+          0.173257586353033
+        ],
+        "p": 6.3316095322455315e-09
+      },
+      "rule_contrasts": {
+        "Nash minus Utilitarian": {
+          "estimate": 0.0019993706186398675,
+          "se": 0.009710897725338726,
+          "ci": [
+            -0.01740631001017695,
+            0.02140505124745669
+          ],
+          "p": 0.8375412140515798
+        },
+        "Nash minus Kalai-Smorodinsky": {
+          "estimate": 0.005996152737505593,
+          "se": 0.0028195190434250838,
+          "ci": [
+            0.0003617935226199508,
+            0.011630511952391235
+          ],
+          "p": 0.03737186518502292
+        },
+        "Capped geometric pool minus Utilitarian": {
+          "estimate": 0.002516707635320113,
+          "se": 0.007428803488179387,
+          "ci": [
+            -0.012328571557528256,
+            0.01736198682816848
+          ],
+          "p": 0.7359043077718486
+        },
+        "Egalitarian minus Utilitarian": {
+          "estimate": 0.06728447143045552,
+          "se": 0.023699066992912708,
+          "ci": [
+            0.01992566503860295,
+            0.11464327782230808
+          ],
+          "p": 0.00608237038844932
+        },
+        "Profile-index targeting minus One learner at random": {
+          "estimate": -0.03318221237076425,
+          "se": 0.017575655268779588,
+          "ci": [
+            -0.06830435685573477,
+            0.0019399321142062748
+          ],
+          "p": 0.063637858631024
+        }
+      },
+      "win_shares": {
+        "Utilitarian beats Nash": 0.35267857142857145,
+        "Utilitarian beats Kalai-Smorodinsky": 0.31473214285714285,
+        "Utilitarian beats Capped geometric pool": 0.44642857142857145,
+        "Utilitarian beats Egalitarian": 0.6160714285714286,
+        "Utilitarian beats Profile-index targeting": 0.7723214285714286,
+        "Utilitarian beats First-listed learner": 0.7700892857142857,
+        "Utilitarian beats Second-listed learner": 0.8504464285714286,
+        "Nash beats Utilitarian": 0.6473214285714286,
+        "Nash beats Kalai-Smorodinsky": 0.49330357142857145,
+        "Nash beats Capped geometric pool": 0.5133928571428571,
+        "Nash beats Egalitarian": 0.7455357142857143,
+        "Nash beats Profile-index targeting": 0.7589285714285714,
+        "Nash beats First-listed learner": 0.7879464285714286,
+        "Nash beats Second-listed learner": 0.8549107142857143,
+        "Kalai-Smorodinsky beats Utilitarian": 0.6852678571428571,
+        "Kalai-Smorodinsky beats Nash": 0.5066964285714286,
+        "Kalai-Smorodinsky beats Capped geometric pool": 0.5602678571428571,
+        "Kalai-Smorodinsky beats Egalitarian": 0.7142857142857143,
+        "Kalai-Smorodinsky beats Profile-index targeting": 0.765625,
+        "Kalai-Smorodinsky beats First-listed learner": 0.796875,
+        "Kalai-Smorodinsky beats Second-listed learner": 0.8504464285714286,
+        "Capped geometric pool beats Utilitarian": 0.5535714285714286,
+        "Capped geometric pool beats Nash": 0.48660714285714285,
+        "Capped geometric pool beats Kalai-Smorodinsky": 0.43973214285714285,
+        "Capped geometric pool beats Egalitarian": 0.7053571428571429,
+        "Capped geometric pool beats Profile-index targeting": 0.7633928571428571,
+        "Capped geometric pool beats First-listed learner": 0.7745535714285714,
+        "Capped geometric pool beats Second-listed learner": 0.8504464285714286,
+        "Egalitarian beats Utilitarian": 0.38392857142857145,
+        "Egalitarian beats Nash": 0.2544642857142857,
+        "Egalitarian beats Kalai-Smorodinsky": 0.2857142857142857,
+        "Egalitarian beats Capped geometric pool": 0.29464285714285715,
+        "Egalitarian beats Profile-index targeting": 0.5870535714285714,
+        "Egalitarian beats First-listed learner": 0.4955357142857143,
+        "Egalitarian beats Second-listed learner": 0.7232142857142857,
+        "Profile-index targeting beats Utilitarian": 0.22767857142857142,
+        "Profile-index targeting beats Nash": 0.24107142857142858,
+        "Profile-index targeting beats Kalai-Smorodinsky": 0.234375,
+        "Profile-index targeting beats Capped geometric pool": 0.23660714285714285,
+        "Profile-index targeting beats Egalitarian": 0.24107142857142858,
+        "Profile-index targeting beats First-listed learner": 0.2857142857142857,
+        "Profile-index targeting beats Second-listed learner": 0.2924107142857143,
+        "First-listed learner beats Utilitarian": 0.22991071428571427,
+        "First-listed learner beats Nash": 0.21205357142857142,
+        "First-listed learner beats Kalai-Smorodinsky": 0.203125,
+        "First-listed learner beats Capped geometric pool": 0.22544642857142858,
+        "First-listed learner beats Egalitarian": 0.16964285714285715,
+        "First-listed learner beats Profile-index targeting": 0.21428571428571427,
+        "First-listed learner beats Second-listed learner": 0.5066964285714286,
+        "Second-listed learner beats Utilitarian": 0.14955357142857142,
+        "Second-listed learner beats Nash": 0.14508928571428573,
+        "Second-listed learner beats Kalai-Smorodinsky": 0.14955357142857142,
+        "Second-listed learner beats Capped geometric pool": 0.14955357142857142,
+        "Second-listed learner beats Egalitarian": 0.16071428571428573,
+        "Second-listed learner beats Profile-index targeting": 0.20758928571428573,
+        "Second-listed learner beats First-listed learner": 0.49330357142857145
+      },
+      "held_out_contrasts": {
+        "Generic mixture minus Equal blend": {
+          "estimate": -0.016761247880004403,
+          "se": 0.005009033774565742,
+          "ci": [
+            -0.02677100315057482,
+            -0.006751492609433984
+          ],
+          "p": 0.0013848808668881622
+        },
+        "Power mean minus Equal blend": {
+          "estimate": -0.007767406133796084,
+          "se": 0.003273379827476896,
+          "ci": [
+            -0.014308733754112714,
+            -0.0012260785134794536
+          ],
+          "p": 0.020713169441737907
+        }
+      },
+      "entropy_slopes": {
+        "Observed": -0.11240396955267642,
+        "Utilitarian": 1.854313463608821e-17,
+        "Nash": -0.14299438685421312,
+        "Kalai-Smorodinsky": -0.1225873916724588,
+        "Capped geometric pool": -0.09873195946068883,
+        "Egalitarian": -0.22385559179323614,
+        "Power mean, exponent 0.5": -0.03912720510895082
+      }
+    }
+  },
+  "model_contrasts": {
+    "gemini-3.5-flash-lite minus gpt-6-luna": {
+      "estimate": 0.15118951517839774,
+      "se": 0.0425124555922252,
+      "ci": [
+        0.06623515160634152,
+        0.23614387875045395
+      ],
+      "p": 0.000720244262302286
+    },
+    "gemini-3.5-flash-lite minus claude-haiku-5-5": {
+      "estimate": 0.1806587237241597,
+      "se": 0.04402654471581761,
+      "ci": [
+        0.09267869447143907,
+        0.26863875297688034
+      ],
+      "p": 0.00011910479414804731
+    },
+    "gpt-6-luna minus claude-haiku-5-5": {
+      "estimate": 0.02946920854576199,
+      "se": 0.03569090598331667,
+      "ci": [
+        -0.04185337587999581,
+        0.10079179297151979
+      ],
+      "p": 0.41210239784302805
+    }
+  },
+  "effort_contrasts": {
+    "gemini-3.5-flash-lite: high minus low": {
+      "estimate": -0.1563893433239692,
+      "se": 0.06803400678258072,
+      "ci": [
+        -0.2971284092220554,
+        -0.015650277425882986
+      ],
+      "p": 0.03094579697444171
+    },
+    "claude-haiku-5-5: high minus low": {
+      "estimate": -0.006806678482852385,
+      "se": 0.09117908744459585,
+      "ci": [
+        -0.1954249916361788,
+        0.18181163467047404
+      ],
+      "p": 0.9411372936971414
+    },
+    "high effort: Gemini minus Haiku": {
+      "estimate": 0.09180127275254239,
+      "se": 0.07548902708089539,
+      "ci": [
+        -0.06435967762148091,
+        0.24796222312656568
+      ],
+      "p": 0.2362856436410981
+    }
+  }
+}

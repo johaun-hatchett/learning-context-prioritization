@@ -1,0 +1,10 @@
+The learner(s) want to practice using the Fundamental Theorem of Calculus to evaluate definite integrals.
+
+LEARNER 2: The learner rarely has an uneasy, upset feeling when taking an exam. The learner very frequently reads their class notes and course readings over and over again when studying for this course. The learner frequently tries to decide if there is good supporting evidence when a theory, interpretation, or conclusion is presented in class or in the readings. The learner very strongly manages to keep working until they finish, even when course materials are dull and uninteresting. The learner often asks another student in the class for help when they cannot understand the material.
+
+LEARNER 1: The learner rarely prefers course material that arouses their curiosity if it is difficult to learn. The learner moderately likes the subject matter of this course. The learner sometimes has an uneasy, upset feeling when taking exams. The learner sometimes goes over their class notes and makes an outline of important concepts when studying for this course. The learner does not frequently try to determine which concepts they don't understand well when studying for this course.
+
+
+Which strategies should be prioritized in instruction?
+
+STRATEGIES: Accessible Vocabulary and Syntax, Check-ins, Chunking, Clear Structure and Presentation, Competency-based Learning and Assessment, Cultural and Life Experiences Connections, Debriefing, Error Analysis, Explaining Their Thinking, Explicit Instruction, Foster Growth Mindset, Goal Setting and Monitoring, Guided Practice, Immediate Feedback, Inquiry-based Learning, Metaphors and Analogies, Mnemonic Device, Pairing Non-examples with Examples, Problem-based Learning, Real-world Math, Strengths-based Approach, Worked Examples

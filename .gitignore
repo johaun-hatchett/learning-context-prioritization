@@ -1,0 +1,51 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.env
+
+# The manuscript is an Overleaf clone with its own git repo.
+/paper/
+
+# Local only: backups, archived drafts, review notes, downloaded source pages, analysis caches.
+/_to_delete/
+/archive/
+/signal-revision-comments.md
+/data/strategy_map/sources/
+/results/cache/
+
+# LLM caches: only the policy counts, run designs and an example prompt are tracked.
+# Per-trial answers (tmp/), interaction logs and run metadata stay local; the accepted
+# strategy lists are released in data/accepted-trials.jsonl.gz instead.
+/runs/**
+!/runs/**/
+!/runs/**/*.npz
+!/runs/**/*.csv
+!/runs/**/design.json
+!/runs/**/example-prompt.txt
+/runs/**/tmp/
+
+# Not part of the final paper: exploratory analyses, their tests and reports, and older inputs.
+# They stay in the authors' working copy.
+/AGENTS.md
+/configs/
+/data/strategy_map/
+/results/measurement_review/
+/results/figures/
+/results/mmd-*.json
+/results/signal-order-checks.json
+/src/*.template.md
+/src/affinity_additivity.py
+/src/affinity_regression.py
+/src/construct_map.py
+/src/construct_map_variants.py
+/src/divergence_comparison.py
+/src/figure1_mockup.py
+/src/plots.py
+/src/representational_similarity.py
+/src/signal_*.py
+/tests/test_affinity_additivity.py
+/tests/test_construct_map.py
+/tests/test_signal_*.py
+/src/check_literals.py
