@@ -19,5 +19,5 @@ dependencies:
       - openai
       - anthropic
       - google-genai
-      # Shared toolkit. Needs a tag that includes lcv.experimental (added after v0.2.0).
-      - lcv @ git+https://github.com/johaun-hatchett/learning-context-vault@v0.3.0
+      # Shared toolkit (needs lcv.experimental, added in v0.3.0).
+      - lcv @ git+https://github.com/johaun-hatchett/learning-context-vault@v0.3.1
